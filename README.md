@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/gazi-ah/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://coderchef26.github.io" target="_blank">
+  <a href="https://coderchef26.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:alshafaraz.gazi@gmail.com">
@@ -140,7 +140,7 @@ I post regularly on [LinkedIn](https://www.linkedin.com/in/gazi-ah/) about AI in
 If you're building something interesting, have a project to discuss, or just want to talk shop — reach out.
 
 **LinkedIn:** [linkedin.com/in/gazi-ah](https://www.linkedin.com/in/gazi-ah/)  
-**Portfolio:** [coderchef26.github.io](https://coderchef26.github.io)  
+**Portfolio:** [coderchef26.dev](https://coderchef26.dev)  
 **Email:** alshafaraz.gazi@gmail.com
 
 <p align="center">
